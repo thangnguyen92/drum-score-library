@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="Score library: drum charts that follow their recordings, with synced lyrics where available." />
+    <title>Score Library</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c1a17'/%3E%3Cpath d='M9 22 23 8M23 22 9 8' stroke='%23fbf8f1' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <script type="module" crossorigin src="./assets/index-Dxb660e4.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CRn0YLyG.css">
+  </head>
+  <body class="view-loading">
+    <a class="skip-link" href="#transport" id="skip-link">Skip to player controls</a>
+
+    <header class="topbar">
+      <!-- library header -->
+      <div class="topbar__inner" data-for="library notfound">
+        <div class="brand">
+          <h1 class="brand__title" id="library-title" tabindex="-1">Score Library</h1>
+          <p class="brand__sub">Drum charts that follow the recording</p>
+        </div>
+      </div>
+      <!-- player header -->
+      <div class="topbar__inner topbar__inner--player" data-for="player">
+        <a class="crumb" id="crumb" href="#/" aria-label="Back to library">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Library</span>
+        </a>
+        <div class="brand">
+          <h1 class="brand__title" id="song-title" tabindex="-1">—</h1>
+          <p class="brand__sub" id="song-sub"></p>
+        </div>
+        <div class="topbar__actions">
+          <span class="badge" id="song-badge" hidden></span>
+          <button type="button" class="icon-btn" id="info-open" aria-haspopup="dialog" aria-controls="info" aria-label="About this chart">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 9v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="10" cy="6.3" r="1" fill="currentColor"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="status" aria-live="off" data-for="player">
+        <div class="status__inner">
+          <span class="status__section" id="status-section"></span>
+          <span class="status__bar" id="status-bar">Bar 1</span>
+          <span class="countin" id="countin" aria-hidden="true" hidden>
+            <i></i><i></i><i></i><i></i>
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============ library view ============ -->
+    <main class="library" id="view-library" data-for="library" aria-labelledby="library-title">
+      <div class="library__bar">
+        <p class="library__stats" id="lib-stats" aria-live="polite"></p>
+        <label class="search">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span class="sr-only">Search songs by title or tag</span>
+          <input type="search" id="search" placeholder="Search title or tag" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" inputmode="search" />
+          <kbd class="search__kbd" aria-hidden="true">/</kbd>
+        </label>
+      </div>
+      <ul class="cards" id="cards" aria-label="Songs"></ul>
+      <p class="library__empty" id="lib-empty" hidden></p>
+      <p class="library__msg" id="lib-msg" role="status" hidden></p>
+    </main>
+
+    <!-- ============ player view ============ -->
+    <main class="main" id="view-player" data-for="player" aria-labelledby="song-title">
+      <div class="player-layout" id="player-layout">
+        <div class="paper">
+          <div class="score-scroller" id="score-scroller">
+            <div class="score-stage" id="score-stage">
+              <div id="osmd" class="osmd" aria-hidden="true"></div>
+              <div class="overlay" aria-hidden="true">
+                <div class="hl-measure" id="hl-measure"></div>
+                <div class="hl-chord" id="hl-chord"></div>
+                <div class="playhead" id="playhead"></div>
+              </div>
+            </div>
+          </div>
+          <p class="score-loading" id="score-loading" role="status">Loading score…</p>
+          <p class="score-hint">Click or tap a note or bar to jump there.</p>
+        </div>
+
+        <aside class="lyrics" id="lyrics" aria-label="Lyrics" hidden>
+          <div class="lyrics__head">
+            <span class="lyrics__label">Lyrics</span>
+            <button type="button" class="lyrics__resume" id="lyrics-resume" hidden>Follow</button>
+          </div>
+          <ol class="lyrics__list" id="lyrics-list" tabindex="-1"></ol>
+        </aside>
+        <p class="lyrics-none" id="lyrics-none" hidden>Instrumental — no lyric track</p>
+      </div>
+      <p class="sr-only" id="sr-status" role="status" aria-live="polite"></p>
+    </main>
+
+    <!-- ============ not found ============ -->
+    <main class="notfound" id="view-notfound" data-for="notfound">
+      <div class="notfound__card">
+        <h2 id="notfound-title" tabindex="-1">Song not found</h2>
+        <p id="notfound-msg">There’s no song at this address.</p>
+        <a class="notfound__link" href="#/">← Back to the library</a>
+      </div>
+    </main>
+
+    <section class="transport" id="transport" aria-label="Player controls" data-for="player" tabindex="-1">
+      <div class="transport__inner">
+        <div class="progress">
+          <span class="time" id="time-current" aria-label="Current time">0:00.0</span>
+          <div class="progress__track">
+            <div class="progress__ticks" id="section-ticks" aria-hidden="true"></div>
+            <input type="range" id="seek" class="seek" min="0" max="1" step="0.01" value="0" aria-label="Seek" aria-valuetext="0:00" />
+          </div>
+          <span class="time time--total" id="time-total" aria-label="Total time">0:00.0</span>
+        </div>
+        <div class="controls">
+          <div class="controls__main">
+            <button type="button" class="btn" id="btn-restart" aria-label="Restart from the beginning" title="Restart (Home)">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 4v12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M16 4.5v11L7.5 10z" fill="currentColor"/></svg>
+            </button>
+            <button type="button" class="btn" id="btn-back" aria-label="Back 5 seconds" title="Back 5 s (←)">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10a6 6 0 1 0 1.8-4.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M5.6 2.8v3.4H9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="btn__num">5</span>
+            </button>
+            <button type="button" class="btn btn--play" id="btn-play" aria-label="Play" title="Play / pause (Space)" disabled>
+              <svg class="i-play" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 4.2v11.6L16 10z" fill="currentColor"/></svg>
+              <svg class="i-pause" viewBox="0 0 20 20" aria-hidden="true"><rect x="5.2" y="4.2" width="3.4" height="11.6" rx="1" fill="currentColor"/><rect x="11.4" y="4.2" width="3.4" height="11.6" rx="1" fill="currentColor"/></svg>
+            </button>
+            <button type="button" class="btn" id="btn-fwd" aria-label="Forward 5 seconds" title="Forward 5 s (→)">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M15.5 10a6 6 0 1 1-1.8-4.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M14.4 2.8v3.4H11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="btn__num">5</span>
+            </button>
+          </div>
+          <div class="speed" role="radiogroup" aria-label="Playback speed" id="speed">
+            <button type="button" role="radio" aria-checked="false" data-rate="0.5">0.5×</button>
+            <button type="button" role="radio" aria-checked="false" data-rate="0.75">0.75×</button>
+            <button type="button" role="radio" aria-checked="true" data-rate="1" tabindex="0">1×</button>
+            <button type="button" role="radio" aria-checked="false" data-rate="1.25">1.25×</button>
+          </div>
+        </div>
+      </div>
+      <audio id="audio" preload="auto"></audio>
+    </section>
+
+    <dialog class="info" id="info" aria-labelledby="info-title">
+      <div class="info__head">
+        <h2 id="info-title">About this chart</h2>
+        <button type="button" class="icon-btn" id="info-close" aria-label="Close">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="info__body">
+        <div id="info-about"></div>
+        <h3>Source stats</h3>
+        <dl class="stats" id="stats"></dl>
+        <p class="info__foot" id="info-foot"></p>
+      </div>
+    </dialog>
+
+  </body>
+</html>
