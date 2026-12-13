@@ -905,26 +905,23 @@
   </measure>
   <measure number="10">
     <note>
-     <rest/>
+     <rest measure="yes"/>
      <duration>16</duration>
      <voice>1</voice>
-     <type>whole</type>
     </note>
   </measure>
   <measure number="11">
     <note>
-     <rest/>
+     <rest measure="yes"/>
      <duration>16</duration>
      <voice>1</voice>
-     <type>whole</type>
     </note>
   </measure>
   <measure number="12">
     <note>
-     <rest/>
+     <rest measure="yes"/>
      <duration>16</duration>
      <voice>1</voice>
-     <type>whole</type>
     </note>
   </measure>
   <measure number="13">
