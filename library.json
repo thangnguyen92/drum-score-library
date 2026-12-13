@@ -124,6 +124,33 @@
         "anchorSec": 0
       },
       "pdfPath": "songs/trilium-hartekk/score.pdf"
+    },
+    {
+      "slug": "mot-ngay-nao-do",
+      "title": "Một Ngày Nào Đó",
+      "subtitle": "Hoàng Dũng × Đen · own drum transcription",
+      "bpm": 69,
+      "meter": "4/4",
+      "difficulty": "unrated",
+      "duration": 153.04,
+      "hasLyrics": false,
+      "tags": [
+        "drums",
+        "transcription",
+        "vietnamese pop",
+        "ballad"
+      ],
+      "scorePath": "songs/mot-ngay-nao-do/score.musicxml",
+      "audioPath": "songs/mot-ngay-nao-do/audio.m4a",
+      "audioAltPath": "songs/mot-ngay-nao-do/audio.mp3",
+      "lyricsPath": null,
+      "accent": "#8c3b2f",
+      "sync": {
+        "bpm": 69,
+        "anchorMeasureIndex": 0,
+        "anchorSec": 0
+      },
+      "pdfPath": "songs/mot-ngay-nao-do/score.pdf"
     }
   ]
 }
