@@ -1179,6 +1179,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
     </note>
     <note>
      <rest/>
@@ -1193,6 +1194,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>can</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -1201,6 +1203,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>feel</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1226,6 +1229,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>it</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1245,6 +1249,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>coming</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -1253,6 +1258,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>in</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1270,6 +1276,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>the</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1287,6 +1294,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>air</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1304,6 +1312,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tonight,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1329,6 +1338,8 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1354,6 +1365,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>And</text></lyric>
     </note>
     <note>
      <rest/>
@@ -1368,6 +1380,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I've</text></lyric>
     </note>
     <note>
      <rest/>
@@ -1397,6 +1410,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>been</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -1405,6 +1419,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>waiting</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1422,6 +1437,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>for</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -1430,6 +1446,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>this</text></lyric>
     </note>
     <note>
      <rest/>
@@ -1458,6 +1475,13 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>moment,</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>for</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>all</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>my</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>life,</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>oh,</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1495,6 +1519,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Can</text></lyric>
     </note>
     <note>
      <rest/>
@@ -1509,6 +1534,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>you</text></lyric>
     </note>
     <note>
      <rest/>
@@ -1560,6 +1586,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>feel</text></lyric>
     </note>
   </measure>
   <measure number="32">
@@ -1576,6 +1603,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>it</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -1592,6 +1620,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>coming</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1609,6 +1638,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>in</text></lyric>
     </note>
     <note>
      <rest/>
@@ -1651,6 +1681,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>the</text></lyric>
     </note>
   </measure>
   <measure number="34">
@@ -1667,6 +1698,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>air</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -1675,6 +1707,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tonight,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1700,6 +1733,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1737,6 +1771,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1762,6 +1797,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1793,6 +1829,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
     <note>
      <rest/>
@@ -1834,6 +1871,14 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Well,</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>if</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>you</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>told</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>me</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>you</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>were</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>drowning</text></lyric>
     </note>
     <note>
      <rest/>
@@ -1899,6 +1944,12 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>would</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>not</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>lend</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>a</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>hand</text></lyric>
     </note>
     <note>
      <rest/>
@@ -1927,6 +1978,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I've</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1950,6 +2002,12 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>seen</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>your</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>face</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>before</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>my</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>friend</text></lyric>
     </note>
   </measure>
   <measure number="42">
@@ -1986,6 +2044,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>But</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2003,6 +2062,15 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>don't</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>know</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>if</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>you</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>know</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>who</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>I</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>am</text></lyric>
     </note>
     <note>
      <rest/>
@@ -2082,6 +2150,14 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>saw</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>it</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>with</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>my</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>own</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>two</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>eyes</text></lyric>
     </note>
   </measure>
   <measure number="49">
@@ -2099,6 +2175,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>So</text></lyric>
     </note>
     <note>
      <rest/>
@@ -2113,6 +2190,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>you</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -2121,6 +2199,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>can</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2138,6 +2217,15 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>wipe</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>off</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>that</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>grin,</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>I</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>know</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>where</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>you've</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>been</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2164,6 +2252,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>It's</text></lyric>
     </note>
     <note>
      <rest/>
@@ -2178,6 +2267,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>all</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -2186,6 +2276,11 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>been</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>a</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>pack</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>of</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>lies</text></lyric>
     </note>
   </measure>
   <measure number="53">
@@ -2209,6 +2304,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>And</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -2217,6 +2313,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
     </note>
   </measure>
   <measure number="55">
@@ -2245,6 +2342,16 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>can</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>feel</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>it</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>coming</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>in</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>the</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>air</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>tonight,</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>oh,</text></lyric>
+     <lyric number="10"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2316,6 +2423,19 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Well,</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>I've</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>been</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>waiting</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>for</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>this</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>moment</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>for</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>all</text></lyric>
+     <lyric number="10"><syllabic>single</syllabic><text>my</text></lyric>
+     <lyric number="11"><syllabic>single</syllabic><text>life,</text></lyric>
+     <lyric number="12"><syllabic>single</syllabic><text>oh,</text></lyric>
+     <lyric number="13"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
     <note>
      <rest/>
@@ -2345,6 +2465,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
     </note>
     <note>
      <rest/>
@@ -2386,6 +2507,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>can</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -2394,6 +2516,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>feel</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -2402,6 +2525,14 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>it</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>coming</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>in</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>the</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>air</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>tonight,</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>oh,</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2460,6 +2591,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Well,</text></lyric>
     </note>
     <note>
      <rest/>
@@ -2494,6 +2626,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I've</text></lyric>
     </note>
     <note>
      <rest/>
@@ -2510,6 +2643,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>been</text></lyric>
     </note>
     <note>
      <rest/>
@@ -2536,6 +2670,18 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>waiting</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>for</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>this</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>moment</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>for</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>all</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>my</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>life,</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>oh,</text></lyric>
+     <lyric number="10"><syllabic>single</syllabic><text>lord,</text></lyric>
+     <lyric number="11"><syllabic>single</syllabic><text>oh,</text></lyric>
+     <lyric number="12"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
   </measure>
   <measure number="71">
@@ -2609,6 +2755,13 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Well,</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>I</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>remember,</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>I</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>remember</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>don't</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>worry</text></lyric>
     </note>
   </measure>
   <measure number="75">
@@ -2656,6 +2809,11 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>How</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>could</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>I</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>ever</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>forget?</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2693,6 +2851,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>It's</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2718,6 +2877,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>the</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2735,6 +2895,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>first</text></lyric>
     </note>
     <note>
      <rest/>
@@ -2749,6 +2910,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>time,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2766,6 +2928,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>the</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -2774,6 +2937,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>last</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2818,6 +2982,10 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>time</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>we</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>ever</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>met</text></lyric>
     </note>
     <note>
      <rest/>
@@ -2866,6 +3034,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>But</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2897,6 +3066,16 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>know</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>the</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>reason</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>why</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>you</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>keep</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>this</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>silence</text></lyric>
+     <lyric number="10"><syllabic>single</syllabic><text>up</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2914,6 +3093,11 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>No,</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>you</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>don't</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>fool</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>me</text></lyric>
     </note>
     <note>
      <rest/>
@@ -2943,6 +3127,15 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>The</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>hurt</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>doesn't</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>show,</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>but</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>the</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>pain</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>still</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>grows</text></lyric>
     </note>
     <note>
      <rest/>
@@ -2966,6 +3159,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>It's</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -3007,6 +3201,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>no</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -3048,6 +3243,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>stranger</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -3098,6 +3294,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>to</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3134,6 +3331,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>you</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3167,6 +3365,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>and</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -3189,6 +3388,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>me</text></lyric>
     </note>
   </measure>
   <measure number="90">
@@ -3199,6 +3399,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>And</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -3207,6 +3408,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -3223,6 +3425,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>can</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -3231,6 +3434,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>feel</text></lyric>
     </note>
   </measure>
   <measure number="91">
@@ -3249,6 +3453,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>it</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3266,6 +3471,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>coming</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -3299,6 +3505,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>in</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3316,6 +3523,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>the</text></lyric>
     </note>
     <note>
      <rest/>
@@ -3347,6 +3555,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>air</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3366,6 +3575,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tonight,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3397,6 +3607,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -3405,6 +3616,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
     <note>
      <rest/>
@@ -3419,6 +3631,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Well,</text></lyric>
     </note>
   </measure>
   <measure number="94">
@@ -3429,6 +3642,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I've</text></lyric>
     </note>
     <note>
      <rest/>
@@ -3451,6 +3665,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>been</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -3459,6 +3674,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>waiting</text></lyric>
     </note>
   </measure>
   <measure number="95">
@@ -3477,6 +3693,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>for</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3494,6 +3711,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>this</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3536,6 +3754,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>moment</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -3544,6 +3763,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>for</text></lyric>
     </note>
     <note>
      <rest/>
@@ -3558,6 +3778,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>all</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3594,6 +3815,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>my</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3617,6 +3839,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>life,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3642,6 +3865,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <rest/>
@@ -3656,6 +3880,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
   </measure>
   <measure number="98">
@@ -3666,6 +3891,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
     </note>
     <note>
      <rest/>
@@ -3688,6 +3914,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>can</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -3696,6 +3923,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>feel</text></lyric>
     </note>
   </measure>
   <measure number="99">
@@ -3714,6 +3942,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>it</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -3739,6 +3968,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>in</text></lyric>
     </note>
   </measure>
   <measure number="100">
@@ -3763,6 +3993,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>the</text></lyric>
     </note>
     <note>
      <rest/>
@@ -3777,6 +4008,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>air</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3802,6 +4034,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tonight,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -3820,6 +4053,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3854,6 +4088,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3871,6 +4106,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -3896,6 +4132,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3919,6 +4156,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Well,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3955,6 +4193,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I've</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -3971,6 +4210,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>been</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3998,6 +4238,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>waiting</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -4006,6 +4247,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>for</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -4031,6 +4273,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>this</text></lyric>
     </note>
   </measure>
   <measure number="104">
@@ -4064,6 +4307,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>moment</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4104,6 +4348,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>for</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4129,6 +4374,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>all</text></lyric>
     </note>
   </measure>
   <measure number="105">
@@ -4147,6 +4393,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>my</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -4155,6 +4402,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>life,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -4171,6 +4419,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -4202,6 +4451,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4221,6 +4471,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4254,6 +4505,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>can</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4271,6 +4523,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>feel</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4290,6 +4543,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>it</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -4306,6 +4560,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>coming</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4332,6 +4587,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>in</text></lyric>
     </note>
   </measure>
   <measure number="108">
@@ -4356,6 +4612,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>the</text></lyric>
     </note>
     <note>
      <rest/>
@@ -4378,6 +4635,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>air</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -4404,6 +4662,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tonight,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -4428,6 +4687,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4468,6 +4728,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4487,6 +4748,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>And</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4510,6 +4772,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I've</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -4535,6 +4798,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>been</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4554,6 +4818,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>waiting</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4562,6 +4827,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>for</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4605,6 +4871,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>this</text></lyric>
     </note>
   </measure>
   <measure number="112">
@@ -4621,6 +4888,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>moment</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -4629,6 +4897,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>for</text></lyric>
     </note>
     <note>
      <rest/>
@@ -4651,6 +4920,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>all</text></lyric>
     </note>
   </measure>
   <measure number="113">
@@ -4661,6 +4931,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>my</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4684,6 +4955,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>life,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -4700,6 +4972,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4723,6 +4996,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4742,6 +5016,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4765,6 +5040,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>can</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -4781,6 +5057,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>feel</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4800,6 +5077,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>it</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -4808,6 +5086,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>in</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -4833,6 +5112,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>the</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4858,6 +5138,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>air</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4866,6 +5147,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tonight,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4889,6 +5171,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4916,6 +5199,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -4924,6 +5208,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -4932,6 +5217,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4957,6 +5243,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <rest/>
@@ -4971,6 +5258,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4990,6 +5278,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Well,</text></lyric>
     </note>
     <note>
      <rest/>
@@ -5004,6 +5293,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I've</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -5029,6 +5319,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>been</text></lyric>
     </note>
   </measure>
   <measure number="119">
@@ -5039,6 +5330,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>waiting</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -5064,6 +5356,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>for</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5090,6 +5383,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>this</text></lyric>
     </note>
   </measure>
   <measure number="120">
@@ -5114,6 +5408,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>moment</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5137,6 +5432,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>for</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -5145,6 +5441,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>all</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5170,6 +5467,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>my</text></lyric>
     </note>
   </measure>
   <measure number="121">
@@ -5180,6 +5478,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>life,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -5205,6 +5504,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -5213,6 +5513,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -5238,6 +5539,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5261,6 +5563,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5280,6 +5583,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
     </note>
     <note>
      <rest/>
@@ -5294,6 +5598,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>can</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -5302,6 +5607,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>feel</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5319,6 +5625,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>it</text></lyric>
     </note>
   </measure>
   <measure number="123">
@@ -5329,6 +5636,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>in</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -5337,6 +5645,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>the</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -5345,6 +5654,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>air</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5362,6 +5672,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tonight,</text></lyric>
     </note>
   </measure>
   <measure number="124">
@@ -5378,6 +5689,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -5386,6 +5698,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord,</text></lyric>
     </note>
     <note>
      <rest/>
@@ -5400,6 +5713,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -5408,6 +5722,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord,</text></lyric>
     </note>
   </measure>
   <measure number="125">
@@ -5418,6 +5733,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <rest/>
@@ -5432,6 +5748,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -5440,6 +5757,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>oh,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -5448,6 +5766,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lord</text></lyric>
     </note>
     <note>
      <rest/>

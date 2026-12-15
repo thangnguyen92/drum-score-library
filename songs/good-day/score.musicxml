@@ -1161,6 +1161,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>어쩜</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1268,6 +1269,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>이렇게</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1338,6 +1340,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>하늘은</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1399,6 +1402,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>더</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1467,6 +1471,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>파란</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1519,6 +1524,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>건지</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1536,6 +1542,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>오늘따라</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1606,6 +1613,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>왜</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1693,6 +1701,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>바람은</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1763,6 +1772,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>또</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1806,6 +1816,7 @@
      <voice>1</voice>
      <type>whole</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>완벽한지</text></lyric>
     </note>
   </measure>
   <measure number="18">
@@ -1816,6 +1827,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>그냥</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1841,6 +1853,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>모르는</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1883,6 +1896,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>척</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1919,6 +1933,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>하나</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1978,6 +1993,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>못들은</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2003,6 +2019,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>척</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2039,6 +2056,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>지워버린</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2098,6 +2116,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>척</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2167,6 +2186,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>딴</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2192,6 +2212,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>얘길</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2251,6 +2272,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>시작할까</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2278,6 +2300,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>아무</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2390,6 +2413,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>말</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2474,6 +2498,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>못하게</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2586,6 +2611,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>입맞출까</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2622,6 +2648,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>눈물이</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2681,6 +2708,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>차올라서</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2759,6 +2787,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>고갤</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2818,6 +2847,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>들어</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2854,6 +2884,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>흐르지</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2904,6 +2935,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>못하게</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2965,6 +2997,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>또</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2990,6 +3023,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>살짝</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3049,6 +3083,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>웃어</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3085,6 +3120,33 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>내게</text></lyric>
+    </note>
+    <note>
+     <chord/>
+     <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+     <duration>2</duration>
+     <instrument id="P1-I37"/>
+     <voice>1</voice>
+     <type>eighth</type>
+     <notehead>normal</notehead>
+    </note>
+    <note>
+     <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+     <duration>2</duration>
+     <instrument id="P1-I46"/>
+     <voice>1</voice>
+     <type>eighth</type>
+     <notehead>x</notehead>
+    </note>
+    <note>
+     <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+     <duration>2</duration>
+     <instrument id="P1-I46"/>
+     <voice>1</voice>
+     <type>eighth</type>
+     <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>왜</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3135,31 +3197,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
-    </note>
-    <note>
-     <chord/>
-     <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
-     <duration>2</duration>
-     <instrument id="P1-I37"/>
-     <voice>1</voice>
-     <type>eighth</type>
-     <notehead>normal</notehead>
-    </note>
-    <note>
-     <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
-     <duration>2</duration>
-     <instrument id="P1-I46"/>
-     <voice>1</voice>
-     <type>eighth</type>
-     <notehead>x</notehead>
-    </note>
-    <note>
-     <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
-     <duration>2</duration>
-     <instrument id="P1-I46"/>
-     <voice>1</voice>
-     <type>eighth</type>
-     <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>이러는지</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3187,6 +3225,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>무슨</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3246,6 +3285,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>말을</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3279,6 +3319,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>하는지</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3315,6 +3356,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>오늘</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3340,6 +3382,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>했던</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3382,6 +3425,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>모든</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3451,6 +3495,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>말</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3484,6 +3529,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>저</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3518,6 +3564,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>하늘</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3551,6 +3598,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>위로</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3587,6 +3635,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>한번도</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -3637,6 +3686,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>못했던</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3714,6 +3764,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>말</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3790,6 +3841,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>울면서</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3860,6 +3912,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>할</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3919,6 +3972,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>줄은</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3980,6 +4034,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>나</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4055,6 +4110,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>몰랐던</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4132,6 +4188,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>말</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4165,6 +4222,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>나는요</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4623,6 +4681,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>오빠가</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5053,6 +5112,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>좋은</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -5548,6 +5608,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>걸</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6087,6 +6148,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>어떡해</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6128,6 +6190,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>새로</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6287,6 +6350,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>바뀐</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6391,6 +6455,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>내</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6461,6 +6526,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>머리가</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6573,6 +6639,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>별로였는지</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6590,6 +6657,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>입고</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6652,6 +6720,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>나왔던</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6740,6 +6809,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>옷이</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -6775,6 +6845,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>실수였던</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -6809,6 +6880,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>건지</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6834,6 +6906,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>아직</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6859,6 +6932,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>모르는</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6876,6 +6950,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>척</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6937,6 +7012,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>기억</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6962,6 +7038,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>안</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6996,6 +7073,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>나는</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7021,6 +7099,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>척</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7057,6 +7136,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>아무</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7116,6 +7196,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>일없던</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7194,6 +7275,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>것처럼</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7253,6 +7335,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>굴어볼까</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7280,6 +7363,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>그냥</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7443,6 +7527,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>나가자고</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7563,6 +7648,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>얘기할까</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7599,6 +7685,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>눈물이</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7658,6 +7745,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>차올라서</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7744,6 +7832,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>고갤</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7803,6 +7892,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>들어</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7839,6 +7929,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>흐르지</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7889,6 +7980,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>못하게</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7950,6 +8042,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>또</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7975,6 +8068,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>살짝</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8034,6 +8128,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>웃어</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8070,6 +8165,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>내게</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8095,6 +8191,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>왜</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8154,6 +8251,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>이러는지</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8181,6 +8279,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>무슨</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8240,6 +8339,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>말을</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8273,6 +8373,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>하는지</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8300,6 +8401,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>오늘</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8325,6 +8427,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>했던</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8367,6 +8470,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>모든</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8436,6 +8540,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>말</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8461,6 +8566,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>저</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8495,6 +8601,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>하늘</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8520,6 +8627,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>위로</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8556,6 +8664,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>한번도</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8624,6 +8733,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>못했던</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8694,6 +8804,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>말</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8753,6 +8864,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>울면서</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -8805,6 +8917,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>할</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -8839,6 +8952,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>줄은</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -8881,6 +8995,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>나</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8932,6 +9047,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>몰랐던</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -8984,6 +9100,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>말</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -8992,6 +9109,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>나는요</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9119,6 +9237,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>오빠가</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9280,6 +9399,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>좋은</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9458,6 +9578,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>걸</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9688,6 +9809,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(휴)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9882,6 +10004,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>어떡해</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9916,6 +10039,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>이런</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9995,6 +10119,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>나를</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -10027,6 +10152,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>보고</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10071,6 +10197,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>그런</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10088,6 +10215,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>슬픈</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10122,6 +10250,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>말은</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10147,6 +10276,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>하지</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10183,6 +10313,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>말아요</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10208,6 +10339,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(하지</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10242,6 +10374,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>말아요)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10267,6 +10400,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>철없는</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10311,6 +10445,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>건지</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10345,6 +10480,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>조금</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10406,6 +10542,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>둔한</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10457,6 +10594,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>건지</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10518,6 +10656,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>믿을</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10543,6 +10682,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>수가</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10593,6 +10733,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>없는걸요</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10629,6 +10770,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>눈물은</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10680,6 +10822,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>나오는데</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -10705,6 +10848,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>활짝</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10760,6 +10904,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>웃어</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -10794,6 +10939,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>네</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10882,6 +11028,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>앞을</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10910,6 +11057,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>막고서</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10927,6 +11075,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>막</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10961,6 +11110,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>크게</text></lyric>
     </note>
     <note>
      <chord/>
@@ -10986,6 +11136,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>웃어</text></lyric>
     </note>
     <note>
      <chord/>
@@ -11022,6 +11173,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>내가</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -11072,6 +11224,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>왜</text></lyric>
     </note>
     <note>
      <chord/>
@@ -11133,6 +11286,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>이러는지</text></lyric>
     </note>
     <note>
      <chord/>
@@ -11158,6 +11312,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>부끄럼도</text></lyric>
     </note>
     <note>
      <chord/>
@@ -11217,6 +11372,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>없는지</text></lyric>
     </note>
     <note>
      <chord/>
@@ -11253,6 +11409,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>자존심은</text></lyric>
     </note>
     <note>
      <chord/>
@@ -11312,6 +11469,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>곱게</text></lyric>
     </note>
     <note>
      <chord/>
@@ -11390,6 +11548,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>접어</text></lyric>
     </note>
     <note>
      <chord/>
@@ -11449,6 +11608,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>하늘위로</text></lyric>
     </note>
     <note>
      <chord/>
@@ -11485,6 +11645,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>한</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -11517,6 +11678,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>번도</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -11568,6 +11730,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>못했던</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -11618,6 +11781,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>말</text></lyric>
     </note>
     <note>
      <chord/>
@@ -11703,6 +11867,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>어쩌면</text></lyric>
     </note>
     <note>
      <chord/>
@@ -11764,6 +11929,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>다신</text></lyric>
     </note>
     <note>
      <chord/>
@@ -11823,6 +11989,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>못할</text></lyric>
     </note>
     <note>
      <chord/>
@@ -11859,6 +12026,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>바로</text></lyric>
     </note>
     <note>
      <chord/>
@@ -11918,6 +12086,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>그</text></lyric>
     </note>
     <note>
      <chord/>
@@ -11979,6 +12148,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>말</text></lyric>
     </note>
     <note>
      <chord/>
@@ -12004,6 +12174,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>나는요</text></lyric>
     </note>
     <note>
      <chord/>
@@ -12090,6 +12261,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>오빠가</text></lyric>
     </note>
     <note>
      <chord/>
@@ -12166,6 +12338,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>좋은</text></lyric>
     </note>
     <note>
      <chord/>
@@ -12261,6 +12434,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>걸</text></lyric>
     </note>
     <note>
      <chord/>
@@ -12338,6 +12512,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(아이쿠,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -12458,6 +12633,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>하나</text></lyric>
     </note>
     <note>
      <chord/>
@@ -12533,6 +12709,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>둘)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -12584,6 +12761,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>I'm</text></lyric>
     </note>
     <note>
      <chord/>
@@ -12601,6 +12779,9 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>in</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>my</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>dream</text></lyric>
     </note>
     <note>
      <rest/>

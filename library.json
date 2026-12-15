@@ -218,7 +218,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 215.11,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -228,7 +228,7 @@
       "scorePath": "songs/another-one-bites-the-dust/score.musicxml",
       "audioPath": "songs/another-one-bites-the-dust/audio.m4a",
       "audioAltPath": "songs/another-one-bites-the-dust/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/another-one-bites-the-dust/lyrics.lrc",
       "accent": "#0f766e",
       "sync": {
         "bpm": 109.95,
@@ -246,7 +246,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 194.17,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -256,7 +256,7 @@
       "scorePath": "songs/bad-guy/score.musicxml",
       "audioPath": "songs/bad-guy/audio.m4a",
       "audioAltPath": "songs/bad-guy/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/bad-guy/lyrics.lrc",
       "accent": "#0369a1",
       "sync": {
         "bpm": 135,
@@ -274,7 +274,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 258.62,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -284,7 +284,7 @@
       "scorePath": "songs/beat-it/score.musicxml",
       "audioPath": "songs/beat-it/audio.m4a",
       "audioAltPath": "songs/beat-it/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/beat-it/lyrics.lrc",
       "accent": "#0369a1",
       "sync": {
         "bpm": 138.95,
@@ -302,7 +302,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 203.27,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -312,7 +312,7 @@
       "scorePath": "songs/blinding-lights/score.musicxml",
       "audioPath": "songs/blinding-lights/audio.m4a",
       "audioAltPath": "songs/blinding-lights/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/blinding-lights/lyrics.lrc",
       "accent": "#1d4ed8",
       "sync": {
         "bpm": 171,
@@ -330,7 +330,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 243.11,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -340,7 +340,7 @@
       "scorePath": "songs/bua-yeu/score.musicxml",
       "audioPath": "songs/bua-yeu/audio.m4a",
       "audioAltPath": "songs/bua-yeu/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/bua-yeu/lyrics.lrc",
       "accent": "#c2410c",
       "sync": {
         "bpm": 110,
@@ -358,7 +358,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 342.87,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -368,7 +368,7 @@
       "scorePath": "songs/buoc-qua-mua-co-don/score.musicxml",
       "audioPath": "songs/buoc-qua-mua-co-don/audio.m4a",
       "audioAltPath": "songs/buoc-qua-mua-co-don/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/buoc-qua-mua-co-don/lyrics.lrc",
       "accent": "#0f766e",
       "sync": {
         "bpm": 68,
@@ -386,7 +386,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 302.86,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -396,7 +396,7 @@
       "scorePath": "songs/chung-ta-cua-hien-tai/score.musicxml",
       "audioPath": "songs/chung-ta-cua-hien-tai/audio.m4a",
       "audioAltPath": "songs/chung-ta-cua-hien-tai/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/chung-ta-cua-hien-tai/lyrics.lrc",
       "accent": "#1d4ed8",
       "sync": {
         "bpm": 78,
@@ -414,7 +414,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 200.27,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -424,7 +424,7 @@
       "scorePath": "songs/dynamite/score.musicxml",
       "audioPath": "songs/dynamite/audio.m4a",
       "audioAltPath": "songs/dynamite/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/dynamite/lyrics.lrc",
       "accent": "#9333ea",
       "sync": {
         "bpm": 114,
@@ -442,7 +442,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 216.57,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -452,7 +452,7 @@
       "scorePath": "songs/fancy/score.musicxml",
       "audioPath": "songs/fancy/audio.m4a",
       "audioAltPath": "songs/fancy/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/fancy/lyrics.lrc",
       "accent": "#c2410c",
       "sync": {
         "bpm": 132,
@@ -470,7 +470,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 233.57,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -480,7 +480,7 @@
       "scorePath": "songs/good-day/score.musicxml",
       "audioPath": "songs/good-day/audio.m4a",
       "audioAltPath": "songs/good-day/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/good-day/lyrics.lrc",
       "accent": "#be123c",
       "sync": {
         "bpm": 128,
@@ -498,7 +498,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 245.78,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -508,7 +508,7 @@
       "scorePath": "songs/hay-trao-cho-anh/score.musicxml",
       "audioPath": "songs/hay-trao-cho-anh/audio.m4a",
       "audioAltPath": "songs/hay-trao-cho-anh/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/hay-trao-cho-anh/lyrics.lrc",
       "accent": "#0f766e",
       "sync": {
         "bpm": 96,
@@ -526,7 +526,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 200.06,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -536,7 +536,7 @@
       "scorePath": "songs/hot/score.musicxml",
       "audioPath": "songs/hot/audio.m4a",
       "audioAltPath": "songs/hot/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/hot/lyrics.lrc",
       "accent": "#a16207",
       "sync": {
         "bpm": 112,
@@ -554,7 +554,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 181.44,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -564,7 +564,7 @@
       "scorePath": "songs/how-you-like-that/score.musicxml",
       "audioPath": "songs/how-you-like-that/audio.m4a",
       "audioAltPath": "songs/how-you-like-that/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/how-you-like-that/lyrics.lrc",
       "accent": "#1d4ed8",
       "sync": {
         "bpm": 130,
@@ -582,7 +582,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 336.55,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -592,7 +592,7 @@
       "scorePath": "songs/in-the-air-tonight/score.musicxml",
       "audioPath": "songs/in-the-air-tonight/audio.m4a",
       "audioAltPath": "songs/in-the-air-tonight/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/in-the-air-tonight/lyrics.lrc",
       "accent": "#be123c",
       "sync": {
         "bpm": 95.05,
@@ -610,7 +610,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 203.99,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -620,7 +620,7 @@
       "scorePath": "songs/levitating/score.musicxml",
       "audioPath": "songs/levitating/audio.m4a",
       "audioAltPath": "songs/levitating/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/levitating/lyrics.lrc",
       "accent": "#4d7c0f",
       "sync": {
         "bpm": 103,
@@ -638,7 +638,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 296.94,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -648,7 +648,7 @@
       "scorePath": "songs/loi-nho/score.musicxml",
       "audioPath": "songs/loi-nho/audio.m4a",
       "audioAltPath": "songs/loi-nho/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/loi-nho/lyrics.lrc",
       "accent": "#9333ea",
       "sync": {
         "bpm": 92,
@@ -666,7 +666,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 301.58,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -676,7 +676,7 @@
       "scorePath": "songs/smells-like-teen-spirit/score.musicxml",
       "audioPath": "songs/smells-like-teen-spirit/audio.m4a",
       "audioAltPath": "songs/smells-like-teen-spirit/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/smells-like-teen-spirit/lyrics.lrc",
       "accent": "#0f766e",
       "sync": {
         "bpm": 118.6,
@@ -694,7 +694,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 154.69,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -704,7 +704,7 @@
       "scorePath": "songs/super-shy/score.musicxml",
       "audioPath": "songs/super-shy/audio.m4a",
       "audioAltPath": "songs/super-shy/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/super-shy/lyrics.lrc",
       "accent": "#1d4ed8",
       "sync": {
         "bpm": 150,
@@ -722,7 +722,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 370.31,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -732,7 +732,7 @@
       "scorePath": "songs/thang-tu-la-loi-noi-doi-cua-em/score.musicxml",
       "audioPath": "songs/thang-tu-la-loi-noi-doi-cua-em/audio.m4a",
       "audioAltPath": "songs/thang-tu-la-loi-noi-doi-cua-em/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/thang-tu-la-loi-noi-doi-cua-em/lyrics.lrc",
       "accent": "#9333ea",
       "sync": {
         "bpm": 133.95,
@@ -750,7 +750,7 @@
       "meter": "4/4",
       "difficulty": "unrated",
       "duration": 271.05,
-      "hasLyrics": false,
+      "hasLyrics": true,
       "tags": [
         "drums",
         "transcription",
@@ -760,7 +760,7 @@
       "scorePath": "songs/uptown-funk/score.musicxml",
       "audioPath": "songs/uptown-funk/audio.m4a",
       "audioAltPath": "songs/uptown-funk/audio.mp3",
-      "lyricsPath": null,
+      "lyricsPath": "songs/uptown-funk/lyrics.lrc",
       "accent": "#be123c",
       "sync": {
         "bpm": 115,

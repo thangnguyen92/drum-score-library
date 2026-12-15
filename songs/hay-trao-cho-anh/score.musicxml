@@ -88,6 +88,10 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>&quot;Hãy</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>trao</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>anh&quot;</text></lyric>
     </note>
     <note>
      <rest/>
@@ -110,6 +114,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Exactly!</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -118,6 +123,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Trao</text></lyric>
     </note>
   </measure>
   <measure number="3">
@@ -134,6 +140,12 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>anh,</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>trao</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>anh</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>đê</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -142,6 +154,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Trao</text></lyric>
     </note>
   </measure>
   <measure number="4">
@@ -158,6 +171,12 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>anh,</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>trao</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>anh</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>đê</text></lyric>
     </note>
     <note>
      <chord/>
@@ -183,6 +202,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Tay</text></lyric>
     </note>
     <note>
      <rest/>
@@ -239,6 +259,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>chân</text></lyric>
     </note>
     <note>
      <rest/>
@@ -328,6 +349,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đâu</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -384,6 +406,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>hết</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -485,6 +508,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>rồi</text></lyric>
     </note>
     <note>
      <rest/>
@@ -552,6 +576,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nào!</text></lyric>
     </note>
     <note>
      <chord/>
@@ -575,6 +600,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(Good</text></lyric>
     </note>
     <note>
      <chord/>
@@ -600,6 +626,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>boy)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -625,6 +652,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>One,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -650,6 +678,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>two</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -658,6 +687,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Bóng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -686,6 +716,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ai</text></lyric>
     </note>
     <note>
      <rest/>
@@ -700,6 +731,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đó</text></lyric>
     </note>
     <note>
      <chord/>
@@ -717,6 +749,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nhẹ</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -725,6 +758,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nhàng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -751,6 +785,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>vụt</text></lyric>
     </note>
     <note>
      <rest/>
@@ -765,6 +800,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>qua</text></lyric>
     </note>
     <note>
      <chord/>
@@ -782,6 +818,8 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nơi</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>đây</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -790,6 +828,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Quyến</text></lyric>
     </note>
     <note>
      <chord/>
@@ -818,6 +857,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>rũ</text></lyric>
     </note>
     <note>
      <rest/>
@@ -832,6 +872,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngây</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -840,6 +881,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngất</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -848,6 +890,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>loạn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -874,6 +917,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nhịp</text></lyric>
     </note>
     <note>
      <rest/>
@@ -888,6 +932,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>làm</text></lyric>
     </note>
     <note>
      <chord/>
@@ -905,6 +950,9 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tim</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>mê</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>say</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -913,6 +961,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Cuốn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -932,6 +981,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lấy</text></lyric>
     </note>
     <note>
      <chord/>
@@ -955,6 +1005,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>áng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -972,6 +1023,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>mây</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -980,6 +1032,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>theo</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1003,6 +1056,11 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cơn</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>sóng</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>xô</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>dập</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>dìu</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1020,6 +1078,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Nụ</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -1028,6 +1087,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cười</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1047,6 +1107,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngọt</text></lyric>
     </note>
     <note>
      <rest/>
@@ -1061,6 +1122,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngào</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1093,6 +1155,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1134,6 +1197,13 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ta</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>tan</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>vào</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>phút</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>giây</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>miên</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>man</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -1142,6 +1212,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Quên</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1159,6 +1230,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>hết</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -1167,6 +1239,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>con</text></lyric>
     </note>
   </measure>
   <measure number="13">
@@ -1177,6 +1250,9 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đường</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>về,</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>eh</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1209,6 +1285,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(Let</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -1217,6 +1294,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>me</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1234,6 +1312,9 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>know</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>your</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>name)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1251,6 +1332,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Chẳng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1274,6 +1356,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>thể</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -1282,6 +1365,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tìm</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1308,6 +1392,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>thấy</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1327,6 +1412,9 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lối</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>về,</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>eh</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1350,6 +1438,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(Let</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1367,6 +1456,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>me</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1384,6 +1474,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>know</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1401,6 +1492,8 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>your</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>name)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1418,6 +1511,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Điệu</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -1426,6 +1520,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nhạc</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -1434,6 +1529,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>hòa</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1451,6 +1547,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>quyện</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1470,6 +1567,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trong</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1493,6 +1591,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ánh</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -1501,6 +1600,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>mắt</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1518,6 +1618,8 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đôi</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>môi</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1535,6 +1637,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Dẫn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1558,6 +1661,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lối</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -1566,6 +1670,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>những</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1583,6 +1688,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>bối</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1602,6 +1708,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>rối</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1634,6 +1741,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>rung</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -1642,6 +1750,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>động</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1659,6 +1768,9 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>khẽ</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>lên</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>ngôi</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1676,6 +1788,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(Và</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -1684,6 +1797,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>rồi</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -1692,6 +1806,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>khẽ,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1709,6 +1824,10 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>và</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>rồi</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>khẽ</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>khẽ)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1735,6 +1854,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Chạm</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1754,6 +1874,10 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nhau</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>mang</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>vô</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>vàn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1777,6 +1901,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Đắm</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -1785,6 +1910,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đuối</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1802,6 +1928,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>vấn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1828,6 +1955,9 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>vương</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>dâng</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>tràn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1851,6 +1981,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Lấp</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -1859,6 +1990,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>kín</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1876,6 +2008,9 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>chốn</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>nhân</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>gian</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1895,6 +2030,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Làn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1918,6 +2054,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>gió</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -1926,6 +2063,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>hoá</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1943,6 +2081,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>sắc</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1960,6 +2099,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>hương</text></lyric>
     </note>
     <note>
      <chord/>
@@ -1977,6 +2117,8 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>mơ</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>màng</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -1985,6 +2127,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Một</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2002,6 +2145,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>giây</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2019,6 +2163,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngang</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2047,6 +2192,8 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>qua</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>đời</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2070,6 +2217,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Cất</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -2078,6 +2226,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tiếng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2095,6 +2244,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nói</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2112,6 +2262,9 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>không</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>nên</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>lời</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2135,6 +2288,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Ấm</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2152,6 +2306,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>áp</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2169,6 +2324,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đến</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2188,6 +2344,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2211,6 +2368,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tay</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -2219,6 +2377,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngàn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2236,6 +2395,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>sao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2253,6 +2413,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trời</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -2261,6 +2422,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lòng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2278,6 +2440,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>càng</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -2286,6 +2449,9 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>thêm</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>chơi</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>vơi</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -2294,6 +2460,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Dịu</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -2302,6 +2469,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>êm</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -2310,6 +2478,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>không</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -2318,6 +2487,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>gian</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2337,6 +2507,8 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>bừng</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>sáng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2392,6 +2564,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Bao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2417,6 +2590,15 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ý</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>thơ</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>tương</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>tư</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>ngẩn</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>ngơ</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>(là</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>la</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>lá)</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -2425,6 +2607,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Lưu</text></lyric>
     </note>
   </measure>
   <measure number="24">
@@ -2441,6 +2624,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>dấu</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2458,6 +2642,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nơi</text></lyric>
     </note>
   </measure>
   <measure number="25">
@@ -2468,6 +2653,13 @@
      <voice>1</voice>
      <type>whole</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>mê</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>cung</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>đẹp</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>thẫn</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>thờ</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>(Gì</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>nào?)</text></lyric>
     </note>
   </measure>
   <measure number="26">
@@ -2478,6 +2670,10 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>trao</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>anh</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2501,6 +2697,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
   </measure>
   <measure number="27">
@@ -2511,6 +2708,14 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>anh</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>thứ</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>anh</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>đang</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>mong</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>chờ</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -2519,6 +2724,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -2527,6 +2733,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -2535,6 +2742,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -2543,6 +2751,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -2551,6 +2760,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -2559,6 +2769,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -2567,6 +2778,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
   </measure>
   <measure number="28">
@@ -2577,6 +2789,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2594,6 +2807,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2611,6 +2825,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>mau</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -2619,6 +2834,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>làm</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -2627,6 +2843,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>điều</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -2635,6 +2852,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ta</text></lyric>
     </note>
     <note>
      <rest/>
@@ -2649,6 +2867,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>muốn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2668,6 +2887,11 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>vào</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>khoảnh</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>khắc</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>này</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>đê</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2691,6 +2915,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -2699,6 +2924,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2725,6 +2951,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -2733,6 +2960,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2765,6 +2993,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đê!</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -2773,6 +3002,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2799,6 +3029,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
   </measure>
   <measure number="30">
@@ -2809,6 +3040,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2832,6 +3064,8 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>đê!</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -2840,6 +3074,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2866,6 +3101,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2883,6 +3119,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2900,6 +3137,10 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>anh</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>đi</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -2908,6 +3149,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Những</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -2916,6 +3158,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>yêu</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2933,6 +3176,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>thương</text></lyric>
     </note>
   </measure>
   <measure number="31">
@@ -2943,6 +3187,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nồng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -2975,6 +3220,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cháy</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -2983,6 +3229,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(một</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3000,6 +3247,9 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>mình</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>anh</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>thôi)</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -3008,6 +3258,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Trao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3084,6 +3335,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3133,6 +3385,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ái</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3243,6 +3496,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ân</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3283,6 +3537,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nguyên</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3339,6 +3594,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>vẹn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3384,6 +3640,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đong</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3449,6 +3706,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đầy</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3482,6 +3740,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>La-la,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3527,6 +3786,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>la-la-la-la-la</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3586,6 +3846,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(huh-huh)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3635,6 +3896,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(yah,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3680,6 +3942,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>yah)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3763,6 +4026,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>La-la,</text></lyric>
     </note>
   </measure>
   <measure number="37">
@@ -3790,6 +4054,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>la-la-la-la-la</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -3806,6 +4071,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(Tay</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -3831,6 +4097,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>chân</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -3847,6 +4114,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nào,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3883,6 +4151,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tay</text></lyric>
     </note>
     <note>
      <chord/>
@@ -3926,6 +4195,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>chân</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -3951,6 +4221,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>này)</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -3959,6 +4230,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>La-la,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4060,6 +4332,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>la-la-la-la-la</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4121,6 +4394,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(yah,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4205,6 +4479,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>yah)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4249,6 +4524,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Câu</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4266,6 +4542,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ca</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4274,6 +4551,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>du</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4282,6 +4560,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>dương</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4299,6 +4578,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>vang</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4316,6 +4596,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>bên</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4324,6 +4605,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tai</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4332,6 +4614,14 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>âu</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>yếm</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>đong</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>đưa</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>bay</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>trong</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>sương</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>mờ</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4366,6 +4656,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hương</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4383,6 +4674,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>thơm</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4391,6 +4683,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>gieo</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4408,6 +4701,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>men</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4416,6 +4710,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>say</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4435,6 +4730,16 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>thôi</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>miên</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>sẽ</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>khiến</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>con</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>tim</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>tuân</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>theo</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>tôn</text></lyric>
+     <lyric number="10"><syllabic>single</syllabic><text>thờ</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4443,6 +4748,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Em</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4451,6 +4757,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>như</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4459,6 +4766,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nam</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4467,6 +4775,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>châm</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4484,6 +4793,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngọt</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4492,6 +4802,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngào</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4509,6 +4820,12 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>hút,</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>ngọt</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>ngào</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>ngọt</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>ngào</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>hút</text></lyric>
     </note>
   </measure>
   <measure number="44">
@@ -4519,6 +4836,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Vạn</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -4527,6 +4845,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>vật</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4544,6 +4863,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>hiến</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -4552,6 +4872,13 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>dâng</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>đôi</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>chân</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>si</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>mê</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>lao</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>đao</text></lyric>
     </note>
     <note>
      <rest/>
@@ -4566,6 +4893,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Vây</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -4574,6 +4902,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>quanh</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -4582,6 +4911,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -4590,6 +4920,11 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ai</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>yêu</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>thương</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>vô</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>bờ</text></lyric>
     </note>
   </measure>
   <measure number="45">
@@ -4600,6 +4935,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Wow</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4732,6 +5068,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Eh-h-h</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4808,6 +5145,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Senorita</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4842,6 +5180,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Người</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4859,6 +5198,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>thướt</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -4867,6 +5207,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tha</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4884,6 +5225,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>kiêu</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4938,6 +5280,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>sa</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4961,6 +5304,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tựa</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -4969,6 +5313,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngàn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -4986,6 +5331,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>hoa</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5003,6 +5349,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(xớ)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5026,6 +5373,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Rực</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5043,6 +5391,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>rỡ</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5060,6 +5409,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>yêu</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5079,6 +5429,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>kiều</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5111,6 +5462,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đẹp</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5128,6 +5480,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>hơn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5145,6 +5498,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nhiều</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5162,6 +5516,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>kiệt</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -5170,6 +5525,9 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tác</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>tác</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>tác</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -5178,6 +5536,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Chạm</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5195,6 +5554,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nhau</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5212,6 +5572,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>mang</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5231,6 +5592,8 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>vô</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>vàn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5254,6 +5617,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Đắm</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -5262,6 +5626,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đuối</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5279,6 +5644,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>vấn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5296,6 +5662,9 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>vương</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>dâng</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>tràn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5319,6 +5688,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Lấp</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5336,6 +5706,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>kín</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5353,6 +5724,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>chốn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5372,6 +5744,8 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nhân</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>gian</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5395,6 +5769,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Làn</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -5403,6 +5778,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>gió</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5420,6 +5796,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>hóa</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5437,6 +5814,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>sắc</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -5445,6 +5823,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>hương</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -5453,6 +5832,8 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>mơ</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>màng</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -5461,6 +5842,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Một</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5487,6 +5869,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>giây</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5506,6 +5889,9 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngang</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>qua</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>đời</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5529,6 +5915,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Cất</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5546,6 +5933,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tiếng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5563,6 +5951,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nói</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5580,6 +5969,9 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>không</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>nên</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>lời</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5603,6 +5995,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Ấm</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5620,6 +6013,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>áp</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5637,6 +6031,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đến</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5656,6 +6051,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <rest/>
@@ -5670,6 +6066,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tay</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5687,6 +6084,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngàn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5704,6 +6102,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>sao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5721,6 +6120,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trời</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -5729,6 +6129,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lòng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5746,6 +6147,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>càng</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -5754,6 +6156,9 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>thêm</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>chơi</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>vơi</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -5762,6 +6167,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Dịu</text></lyric>
     </note>
     <note>
      <rest/>
@@ -5776,6 +6182,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>êm</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5795,6 +6202,10 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>không</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>gian</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>bừng</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>sáng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5812,6 +6223,11 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Đánh</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>thức</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>muôn</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>hoa</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>mừng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5829,6 +6245,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Quấn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5854,6 +6271,17 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>quít</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>hát</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>ngân</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>nga</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>từng</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>chút</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>níu</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>bước</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>chân</text></lyric>
+     <lyric number="10"><syllabic>single</syllabic><text>em</text></lyric>
+     <lyric number="11"><syllabic>single</syllabic><text>dừng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5871,6 +6299,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Bao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5890,6 +6319,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ý</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -5898,6 +6328,14 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>thơ</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>tương</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>tư</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>ngẩn</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>ngơ</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>(là</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>la</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>lá)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5915,6 +6353,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Lưu</text></lyric>
     </note>
   </measure>
   <measure number="56">
@@ -5931,6 +6370,7 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>dấu</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5948,6 +6388,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nơi</text></lyric>
     </note>
     <note>
      <chord/>
@@ -5967,6 +6408,11 @@
      <voice>1</voice>
      <type>whole</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>mê</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>cung</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>đẹp</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>thẫn</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>thờ</text></lyric>
     </note>
   </measure>
   <measure number="58">
@@ -5977,6 +6423,10 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>trao</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>anh</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6000,6 +6450,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
   </measure>
   <measure number="59">
@@ -6010,6 +6461,14 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>anh</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>thứ</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>anh</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>đang</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>mong</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>chờ</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6027,6 +6486,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -6043,6 +6503,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -6067,6 +6528,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -6083,6 +6545,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -6091,6 +6554,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -6099,6 +6563,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -6117,6 +6582,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6134,6 +6600,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -6142,6 +6609,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6168,6 +6636,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>mau</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -6176,6 +6645,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>làm</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6193,6 +6663,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>điều</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -6201,6 +6672,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ta</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -6209,6 +6681,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>muốn</text></lyric>
     </note>
     <note>
      <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
@@ -6217,6 +6690,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>vào</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -6225,6 +6699,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>khoảnh</text></lyric>
     </note>
   </measure>
   <measure number="61">
@@ -6235,6 +6710,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>khắc</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6258,6 +6734,8 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>này</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>đê</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6275,6 +6753,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6301,6 +6780,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -6309,6 +6789,9 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>anh</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>đê!</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6341,6 +6824,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -6349,6 +6833,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6375,6 +6860,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
   </measure>
   <measure number="62">
@@ -6385,6 +6871,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6417,6 +6904,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đê!</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -6425,6 +6913,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6451,6 +6940,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6468,6 +6958,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6485,6 +6976,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -6493,6 +6985,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6510,6 +7003,8 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>đi</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6527,6 +7022,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Những</text></lyric>
     </note>
   </measure>
   <measure number="63">
@@ -6537,6 +7033,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>yêu</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6560,6 +7057,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>thương</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6577,6 +7075,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nồng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6603,6 +7102,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cháy</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6620,6 +7120,10 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(một</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>mình</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>anh</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>thôi)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6669,6 +7173,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Trao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6714,6 +7219,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6797,6 +7303,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ái</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6864,6 +7371,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ân</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6920,6 +7428,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nguyên</text></lyric>
     </note>
     <note>
      <chord/>
@@ -6960,6 +7469,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>vẹn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7045,6 +7555,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đong</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7079,6 +7590,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đầy</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7130,6 +7642,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>La-la,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7262,6 +7775,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>la-la-la-la-la</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7446,6 +7960,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(yah,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7515,6 +8030,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>yah)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7532,6 +8048,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>La-la,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7568,6 +8085,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>la-la-la-la-la</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -7612,6 +8130,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(yah,</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -7637,6 +8156,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>yah)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7654,6 +8174,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Em</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7673,6 +8194,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7690,6 +8212,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ta</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7707,6 +8230,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngắm</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -7715,6 +8239,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>thiên</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7732,6 +8257,12 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đàng</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>vội</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>vàng</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>qua</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>chốc</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>lát</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7751,6 +8282,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Như</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7768,6 +8300,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>thanh</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7785,6 +8318,15 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>âm</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>chứa</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>bao</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>lời</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>gọi</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>mời</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>trong</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>khúc</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>hát</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7802,6 +8344,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Liêu</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7825,6 +8368,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>xiêu</text></lyric>
     </note>
   </measure>
   <measure number="75">
@@ -7835,6 +8379,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ta</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7852,6 +8397,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>xuyến</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7869,6 +8415,13 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>xao</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>rạo</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>rực</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>khát</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>khao</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>trông</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>mong</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7886,6 +8439,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Dịu</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7905,6 +8459,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>dàng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7922,6 +8477,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lại</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -7930,6 +8486,15 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>gần</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>nhau</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>hơn</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>dang</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>tay</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>ôm</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>em</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>vào</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>lòng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7949,6 +8514,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Trao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -7975,6 +8541,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đi</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8001,6 +8568,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8018,6 +8586,14 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>hết</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>đi,</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>đừng</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>ngập</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>ngừng</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>che</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>dấu</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>nữa</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8046,6 +8622,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Quên</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -8054,6 +8631,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đi</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8080,6 +8658,16 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>quên</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>hết</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>đi</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>ngại</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>ngùng</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>lại</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>gần</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>thêm</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>chút</text></lyric>
+     <lyric number="10"><syllabic>single</syllabic><text>nữa</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -8088,6 +8676,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Chìm</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8116,6 +8705,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đắm</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8133,6 +8723,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>giữa</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8159,6 +8750,15 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>khung</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>trời</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>riêng</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>hai</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>ta</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>như</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>dần</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>hòa</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>quyện</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8176,6 +8776,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Mắt</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8204,6 +8805,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nhắm</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -8212,6 +8814,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>mắt,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8238,6 +8841,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tay</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -8246,6 +8850,16 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đan</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>tay</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>hồn</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>lạc</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>về</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>miền</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>trăng</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>sao</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>(Gì</text></lyric>
+     <lyric number="10"><syllabic>single</syllabic><text>nào?)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8274,6 +8888,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Em</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -8282,6 +8897,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8308,6 +8924,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ta</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -8316,6 +8933,15 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngắm</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>thiên</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>đàng</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>vội</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>vàng</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>qua</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>chốc</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>lát</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>(yah)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8335,6 +8961,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Như</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -8343,6 +8970,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>thanh</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8360,6 +8988,16 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>âm</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>chứa</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>bao</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>lời</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>gọi</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>mời</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>trong</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>khúc</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>hát</text></lyric>
+     <lyric number="10"><syllabic>single</syllabic><text>(yah)</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -8368,6 +9006,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Liêu</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8396,6 +9035,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>xiêu</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -8404,6 +9044,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ta</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8421,6 +9062,14 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>xuyến</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>xao</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>rạo</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>rực</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>khát</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>khao</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>trông</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>mong</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8438,6 +9087,7 @@
      <voice>1</voice>
      <type>quarter</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Dịu</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8457,6 +9107,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>dàng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8474,6 +9125,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lại</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -8482,6 +9134,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>gần</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8508,6 +9161,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nhau</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8525,6 +9179,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>hơn</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -8533,6 +9188,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>dang</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -8541,6 +9197,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>tay</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -8549,6 +9206,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ôm</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -8557,6 +9215,9 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>em</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>vào</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>lòng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8574,6 +9235,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Trao</text></lyric>
     </note>
   </measure>
   <measure number="85">
@@ -8584,6 +9246,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đi</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8616,6 +9279,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -8624,6 +9288,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>hết</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8650,6 +9315,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đi</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8667,6 +9333,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đừng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8699,6 +9366,12 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngập</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>ngừng</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>che</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>dấu</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>nữa</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>(yah)</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -8707,6 +9380,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Quên</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8724,6 +9398,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đi</text></lyric>
     </note>
   </measure>
   <measure number="86">
@@ -8734,6 +9409,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>quên</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8766,6 +9442,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>hết</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -8774,6 +9451,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đi</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8791,6 +9469,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngại</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -8799,6 +9478,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>ngùng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8816,6 +9496,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lại</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -8824,6 +9505,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>gần</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -8832,6 +9514,11 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>thêm</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>chút</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>nữa</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>(Tay</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>đâu?)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8858,6 +9545,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Chìm</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8877,6 +9565,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đắm</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8900,6 +9589,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>giữa</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -8908,6 +9598,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>khung</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8925,6 +9616,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trời</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8942,6 +9634,15 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>riêng</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>hai</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>ta</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>như</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>dần</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>hòa</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>quyện</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>(Tay</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>đâu?)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8965,6 +9666,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(Tay</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -8973,6 +9675,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>đâu?)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -8999,6 +9702,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Mắt</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9027,6 +9731,11 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>nhắm</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>mắt,</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>tay</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>đan</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>tay</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9050,6 +9759,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>(One,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9067,6 +9777,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>two,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9093,6 +9804,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>three)</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9119,6 +9831,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hồn</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9142,6 +9855,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>lạc</text></lyric>
     </note>
     <note>
      <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
@@ -9150,6 +9864,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>về</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -9158,6 +9873,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>miền</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9177,6 +9893,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trăng</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9200,6 +9917,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>sao</text></lyric>
     </note>
     <note>
      <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
@@ -9208,6 +9926,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9225,6 +9944,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9251,6 +9971,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9274,6 +9995,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9291,6 +10013,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9317,6 +10040,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9345,6 +10069,86 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>anh</text></lyric>
+    </note>
+    <note>
+     <chord/>
+     <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+     <duration>2</duration>
+     <instrument id="P1-I37"/>
+     <voice>1</voice>
+     <type>eighth</type>
+     <notehead>normal</notehead>
+    </note>
+    <note>
+     <rest/>
+     <duration>1</duration>
+     <voice>1</voice>
+     <type>16th</type>
+    </note>
+    <note>
+     <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
+     <duration>1</duration>
+     <instrument id="P1-I47"/>
+     <voice>1</voice>
+     <type>16th</type>
+     <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
+    </note>
+    <note>
+     <chord/>
+     <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+     <duration>1</duration>
+     <instrument id="P1-I39"/>
+     <voice>1</voice>
+     <type>16th</type>
+     <notehead>normal</notehead>
+    </note>
+    <note>
+     <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+     <duration>2</duration>
+     <instrument id="P1-I37"/>
+     <voice>1</voice>
+     <type>eighth</type>
+     <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
+    </note>
+    <note>
+     <chord/>
+     <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+     <duration>2</duration>
+     <instrument id="P1-I39"/>
+     <voice>1</voice>
+     <type>eighth</type>
+     <notehead>normal</notehead>
+    </note>
+    <note>
+     <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
+     <duration>2</duration>
+     <instrument id="P1-I47"/>
+     <voice>1</voice>
+     <type>eighth</type>
+     <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
+    </note>
+    <note>
+     <chord/>
+     <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+     <duration>2</duration>
+     <instrument id="P1-I39"/>
+     <voice>1</voice>
+     <type>eighth</type>
+     <notehead>normal</notehead>
+    </note>
+    <note>
+     <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+     <duration>2</duration>
+     <instrument id="P1-I46"/>
+     <voice>1</voice>
+     <type>eighth</type>
+     <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9379,86 +10183,13 @@
      <notehead>normal</notehead>
     </note>
     <note>
-     <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
-     <duration>2</duration>
-     <instrument id="P1-I37"/>
-     <voice>1</voice>
-     <type>eighth</type>
-     <notehead>normal</notehead>
-    </note>
-    <note>
-     <chord/>
-     <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
-     <duration>2</duration>
-     <instrument id="P1-I39"/>
-     <voice>1</voice>
-     <type>eighth</type>
-     <notehead>normal</notehead>
-    </note>
-    <note>
-     <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
-     <duration>2</duration>
-     <instrument id="P1-I47"/>
-     <voice>1</voice>
-     <type>eighth</type>
-     <notehead>normal</notehead>
-    </note>
-    <note>
-     <chord/>
-     <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
-     <duration>2</duration>
-     <instrument id="P1-I39"/>
-     <voice>1</voice>
-     <type>eighth</type>
-     <notehead>normal</notehead>
-    </note>
-    <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
      <duration>2</duration>
      <instrument id="P1-I46"/>
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
-    </note>
-    <note>
-     <chord/>
-     <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
-     <duration>2</duration>
-     <instrument id="P1-I37"/>
-     <voice>1</voice>
-     <type>eighth</type>
-     <notehead>normal</notehead>
-    </note>
-    <note>
-     <rest/>
-     <duration>1</duration>
-     <voice>1</voice>
-     <type>16th</type>
-    </note>
-    <note>
-     <unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched>
-     <duration>1</duration>
-     <instrument id="P1-I47"/>
-     <voice>1</voice>
-     <type>16th</type>
-     <notehead>normal</notehead>
-    </note>
-    <note>
-     <chord/>
-     <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
-     <duration>1</duration>
-     <instrument id="P1-I39"/>
-     <voice>1</voice>
-     <type>16th</type>
-     <notehead>normal</notehead>
-    </note>
-    <note>
-     <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
-     <duration>2</duration>
-     <instrument id="P1-I46"/>
-     <voice>1</voice>
-     <type>eighth</type>
-     <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9485,6 +10216,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh,</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9504,6 +10236,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9527,6 +10260,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9544,6 +10278,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9570,6 +10305,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9587,6 +10323,8 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>anh</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9619,6 +10357,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9636,6 +10375,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9690,6 +10430,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>cho</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9722,6 +10463,7 @@
      <voice>1</voice>
      <type>eighth</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>anh</text></lyric>
     </note>
     <note>
      <chord/>
@@ -9748,6 +10490,7 @@
      <voice>1</voice>
      <type>16th</type>
      <notehead>normal</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>Hãy</text></lyric>
     </note>
     <note>
      <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
@@ -9756,6 +10499,15 @@
      <voice>1</voice>
      <type>half</type>
      <notehead>x</notehead>
+      <lyric number="1"><syllabic>single</syllabic><text>trao</text></lyric>
+     <lyric number="2"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="3"><syllabic>single</syllabic><text>anh,</text></lyric>
+     <lyric number="4"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="5"><syllabic>single</syllabic><text>anh,</text></lyric>
+     <lyric number="6"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="7"><syllabic>single</syllabic><text>anh,</text></lyric>
+     <lyric number="8"><syllabic>single</syllabic><text>cho</text></lyric>
+     <lyric number="9"><syllabic>single</syllabic><text>anh</text></lyric>
     </note>
     <note>
      <chord/>

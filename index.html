@@ -8,8 +8,8 @@
     <meta name="description" content="Drum Score Library: drum charts that follow their recordings, with synced lyrics where available." />
     <title>Score Library</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23141310'/%3E%3Cpath d='M9 22 23 8M23 22 9 8' stroke='%23faf7f0' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-BKv2T2lv.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-_xDrY9Yf.css">
+    <script type="module" crossorigin src="./assets/index-JlFx7wN2.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CVVHkbBA.css">
   </head>
   <body class="view-loading">
     <a class="skip-link" href="#transport" id="skip-link">Skip to player controls</a>
@@ -139,7 +139,11 @@
         <aside class="lyrics" id="lyrics" aria-label="Lyrics" hidden>
           <div class="lyrics__head">
             <span class="lyrics__label">Lyrics</span>
-            <button type="button" class="lyrics__resume" id="lyrics-resume" hidden>Follow</button>
+            <span class="lyrics__preview" id="lyrics-preview" hidden></span>
+            <div class="lyrics__actions">
+              <button type="button" class="lyrics__resume" id="lyrics-resume" hidden>Follow</button>
+              <button type="button" class="lyrics__toggle" id="lyrics-toggle" aria-expanded="true" aria-controls="lyrics-list" title="Hide lyrics (L)">Hide</button>
+            </div>
           </div>
           <ol class="lyrics__list" id="lyrics-list" tabindex="-1"></ol>
         </aside>

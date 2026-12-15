@@ -297,7 +297,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>Twinkle,</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>Twinkle,</text></lyric>
     </note>
    <note>
     <chord/>
@@ -356,7 +356,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>twinkle,</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>twinkle,</text></lyric>
     </note>
    <note>
     <chord/>
@@ -446,7 +446,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>little</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>little</text></lyric>
     </note>
    <note>
     <chord/>
@@ -505,7 +505,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>star,</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>star,</text></lyric>
     </note>
    <note>
     <chord/>
@@ -537,7 +537,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>How</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>How</text></lyric>
     </note>
    <note>
     <chord/>
@@ -567,7 +567,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
     </note>
    <note>
     <chord/>
@@ -626,7 +626,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>wonder</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>wonder</text></lyric>
     </note>
    <note>
     <chord/>
@@ -658,7 +658,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>what</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>what</text></lyric>
     </note>
    <note>
     <chord/>
@@ -717,7 +717,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>you</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>you</text></lyric>
     </note>
    <note>
     <chord/>
@@ -747,7 +747,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>are!</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>are!</text></lyric>
     </note>
    <note>
     <chord/>
@@ -782,7 +782,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>Up</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>Up</text></lyric>
     </note>
    <note>
     <chord/>
@@ -812,7 +812,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>above</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>above</text></lyric>
     </note>
    <note>
     <chord/>
@@ -871,7 +871,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>the</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>the</text></lyric>
     </note>
    <note>
     <chord/>
@@ -903,7 +903,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>world</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>world</text></lyric>
     </note>
    <note>
     <chord/>
@@ -962,7 +962,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>so</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>so</text></lyric>
     </note>
    <note>
     <chord/>
@@ -992,7 +992,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>high,</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>high,</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1024,7 +1024,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>Like</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>Like</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1054,7 +1054,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>a</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>a</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1113,7 +1113,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>diamond</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>diamond</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1145,7 +1145,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>in</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>in</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1204,7 +1204,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>the</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>the</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1234,7 +1234,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>sky.</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>sky.</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1269,7 +1269,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>Twinkle,</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>Twinkle,</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1328,7 +1328,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>twinkle,</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>twinkle,</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1418,7 +1418,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>little</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>little</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1477,7 +1477,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>star,</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>star,</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1509,7 +1509,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>How</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>How</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1597,7 +1597,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>I</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1687,7 +1687,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>wonder</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>wonder</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1780,7 +1780,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>what</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>what</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1870,7 +1870,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>you</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>you</text></lyric>
     </note>
    <note>
     <chord/>
@@ -1958,7 +1958,7 @@
     <stem>up</stem>
     <notehead>x</notehead>
     <beam number="1">begin</beam>
-     <lyric number="1"><syllabic>single</syllabic><text>are!</text></lyric>
+      <lyric number="1"><syllabic>single</syllabic><text>are!</text></lyric>
     </note>
    <note>
     <chord/>
