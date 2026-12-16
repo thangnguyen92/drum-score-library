@@ -8,8 +8,8 @@
     <meta name="description" content="Drum Score Library: drum charts that follow their recordings, with synced lyrics where available." />
     <title>Score Library</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23141310'/%3E%3Cpath d='M9 22 23 8M23 22 9 8' stroke='%23faf7f0' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-4XRixPmb.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index--Aj0_oYN.css">
+    <script type="module" crossorigin src="./assets/index-Be4z8FQI.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BziKPP1t.css">
   </head>
   <body class="view-loading">
     <a class="skip-link" href="#transport" id="skip-link">Skip to player controls</a>
@@ -103,9 +103,15 @@
           <div class="paper__bar">
             <p class="paper__hint">
               <span class="paper__eyebrow">Chart</span>
-              <span class="score-hint">Click or tap a note or bar to jump there.</span>
+              <span class="score-hint" id="score-hint">Click or tap a note or bar to jump there.</span>
             </p>
             <span class="paper__note" id="lyrics-none" hidden>Instrumental — no lyric track</span>
+            <div class="transpose" id="transpose" role="group" aria-label="Transpose sheet" hidden>
+              <span class="transpose__label" aria-hidden="true">Key</span>
+              <button type="button" class="transpose__btn" id="tr-down" aria-label="Transpose down one semitone" title="Transpose down a semitone ( [ )">−</button>
+              <button type="button" class="transpose__btn transpose__value" id="tr-value" aria-label="Original key — reset" title="Back to the original key">0</button>
+              <button type="button" class="transpose__btn" id="tr-up" aria-label="Transpose up one semitone" title="Transpose up a semitone ( ] )">+</button>
+            </div>
             <div class="zoom" id="zoom" role="group" aria-label="Score zoom">
               <button type="button" class="zoom__btn" id="zoom-out" aria-label="Zoom out" title="Zoom out (−)">
                 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
