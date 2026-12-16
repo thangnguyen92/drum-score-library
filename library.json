@@ -368,6 +368,13 @@
           "kind": "pitch",
           "scorePath": "songs/mot-ngay-nao-do/guitar.musicxml",
           "pdfPath": "songs/mot-ngay-nao-do/guitar.pdf"
+        },
+        {
+          "id": "vocals",
+          "label": "Vocals",
+          "kind": "pitch",
+          "scorePath": "songs/mot-ngay-nao-do/vocals.musicxml",
+          "pdfPath": "songs/mot-ngay-nao-do/vocals.pdf"
         }
       ]
     },
