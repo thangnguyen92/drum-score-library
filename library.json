@@ -166,219 +166,6 @@
       ]
     },
     {
-      "slug": "co-hen-voi-thanh-xuan",
-      "title": "Có Hẹn Với Thanh Xuân",
-      "subtitle": "Monstar · own drum transcription",
-      "bpm": 100,
-      "meter": "4/4",
-      "difficulty": "unrated",
-      "duration": 219.96,
-      "bars": 89,
-      "hasLyrics": true,
-      "tags": [
-        "drums",
-        "transcription",
-        "vietnamese pop"
-      ],
-      "scorePath": "songs/co-hen-voi-thanh-xuan/score.musicxml",
-      "audioPath": "songs/co-hen-voi-thanh-xuan/audio.m4a",
-      "audioAltPath": "songs/co-hen-voi-thanh-xuan/audio.mp3",
-      "lyricsPath": "songs/co-hen-voi-thanh-xuan/lyrics.lrc",
-      "accent": "#1f6f8b",
-      "sync": {
-        "bpm": 100,
-        "anchorMeasureIndex": 0,
-        "anchorSec": -0.006
-      },
-      "pdfPath": "songs/co-hen-voi-thanh-xuan/score.pdf",
-      "about": {
-        "lead": "An **own drum transcription** of Monstar's *Có Hẹn Với Thanh Xuân*, made by separating the drum stem and detecting hits, then snapping them to a fixed 100 BPM grid. Nobody has checked it note by note by ear.",
-        "sections": [
-          {
-            "title": "Lower-confidence parts",
-            "items": [
-              "**Cymbal voice.** The 8ths are written as *hi-hat*; open hi-hat, ride or shaker all fit the audio in the quieter sections.",
-              "**Tom pitches.** The fill toms were split by measured low-frequency peak, so high/mid/floor order is a best guess.",
-              "**Not detected at all:** ghost notes, hi-hat pedal, and any hand percussion buried in the mix."
-            ]
-          },
-          {
-            "title": "Higher-confidence parts",
-            "text": "Tempo, meter, downbeats, kick pattern, snare backbeat and the section boundaries."
-          },
-          {
-            "title": "Sync",
-            "text": "Bars sit on a fixed **100 BPM** grid with bar 1 starting at **0 s**. Every one of the 603 notated attacks lands within **74 ms** of a detected hit (median 6 ms)."
-          }
-        ],
-        "sources": "Sources: `score.musicxml` (generated from a Demucs drum stem + ADTOF detection), `score.pdf`."
-      },
-      "playlist": "favorite",
-      "parts": [
-        {
-          "id": "drums",
-          "label": "Drums",
-          "kind": "drum",
-          "scorePath": "songs/co-hen-voi-thanh-xuan/score.musicxml",
-          "pdfPath": "songs/co-hen-voi-thanh-xuan/score.pdf",
-          "sync": {
-            "bpm": 100,
-            "anchorMeasureIndex": 0,
-            "anchorSec": -0.006
-          }
-        },
-        {
-          "id": "bass",
-          "label": "Bass",
-          "kind": "pitch",
-          "scorePath": "songs/co-hen-voi-thanh-xuan/bass.musicxml",
-          "pdfPath": "songs/co-hen-voi-thanh-xuan/bass.pdf"
-        },
-        {
-          "id": "piano",
-          "label": "Piano",
-          "kind": "pitch",
-          "scorePath": "songs/co-hen-voi-thanh-xuan/piano.musicxml",
-          "pdfPath": "songs/co-hen-voi-thanh-xuan/piano.pdf"
-        },
-        {
-          "id": "guitar",
-          "label": "Guitar",
-          "kind": "pitch",
-          "scorePath": "songs/co-hen-voi-thanh-xuan/guitar.musicxml",
-          "pdfPath": "songs/co-hen-voi-thanh-xuan/guitar.pdf"
-        }
-      ]
-    },
-    {
-      "slug": "trilium-hartekk",
-      "title": "Trilium (Hartekk)",
-      "subtitle": "Own transcription · first pass",
-      "bpm": 134,
-      "meter": "4/4",
-      "difficulty": "unrated",
-      "duration": 65.37,
-      "bars": 36,
-      "hasLyrics": false,
-      "tags": [
-        "drums",
-        "transcription",
-        "hardtekk",
-        "first pass"
-      ],
-      "scorePath": "songs/trilium-hartekk/score.musicxml",
-      "audioPath": "songs/trilium-hartekk/audio.m4a",
-      "audioAltPath": "songs/trilium-hartekk/audio.mp3",
-      "lyricsPath": null,
-      "accent": "#7a2f8f",
-      "sync": {
-        "bpm": 134,
-        "anchorMeasureIndex": 0,
-        "anchorSec": 0
-      },
-      "pdfPath": "songs/trilium-hartekk/score.pdf",
-      "playlist": "favorite",
-      "parts": [
-        {
-          "id": "drums",
-          "label": "Drums",
-          "kind": "drum",
-          "scorePath": "songs/trilium-hartekk/score.musicxml",
-          "pdfPath": "songs/trilium-hartekk/score.pdf",
-          "sync": {
-            "bpm": 134,
-            "anchorMeasureIndex": 0,
-            "anchorSec": 0
-          }
-        },
-        {
-          "id": "bass",
-          "label": "Bass",
-          "kind": "pitch",
-          "scorePath": "songs/trilium-hartekk/bass.musicxml",
-          "pdfPath": "songs/trilium-hartekk/bass.pdf"
-        },
-        {
-          "id": "piano",
-          "label": "Piano",
-          "kind": "pitch",
-          "scorePath": "songs/trilium-hartekk/piano.musicxml",
-          "pdfPath": "songs/trilium-hartekk/piano.pdf"
-        }
-      ]
-    },
-    {
-      "slug": "mot-ngay-nao-do",
-      "title": "Một Ngày Nào Đó",
-      "subtitle": "Hoàng Dũng × Đen · own drum transcription",
-      "bpm": 69,
-      "meter": "4/4",
-      "difficulty": "unrated",
-      "duration": 153.04,
-      "bars": 44,
-      "hasLyrics": true,
-      "tags": [
-        "drums",
-        "transcription",
-        "vietnamese pop",
-        "ballad"
-      ],
-      "scorePath": "songs/mot-ngay-nao-do/score.musicxml",
-      "audioPath": "songs/mot-ngay-nao-do/audio.m4a",
-      "audioAltPath": "songs/mot-ngay-nao-do/audio.mp3",
-      "lyricsPath": "songs/mot-ngay-nao-do/lyrics.lrc",
-      "accent": "#8c3b2f",
-      "sync": {
-        "bpm": 69,
-        "anchorMeasureIndex": 0,
-        "anchorSec": 0
-      },
-      "pdfPath": "songs/mot-ngay-nao-do/score.pdf",
-      "playlist": "favorite",
-      "parts": [
-        {
-          "id": "drums",
-          "label": "Drums",
-          "kind": "drum",
-          "scorePath": "songs/mot-ngay-nao-do/score.musicxml",
-          "pdfPath": "songs/mot-ngay-nao-do/score.pdf",
-          "sync": {
-            "bpm": 69,
-            "anchorMeasureIndex": 0,
-            "anchorSec": 0
-          }
-        },
-        {
-          "id": "bass",
-          "label": "Bass",
-          "kind": "pitch",
-          "scorePath": "songs/mot-ngay-nao-do/bass.musicxml",
-          "pdfPath": "songs/mot-ngay-nao-do/bass.pdf"
-        },
-        {
-          "id": "piano",
-          "label": "Piano",
-          "kind": "pitch",
-          "scorePath": "songs/mot-ngay-nao-do/piano.musicxml",
-          "pdfPath": "songs/mot-ngay-nao-do/piano.pdf"
-        },
-        {
-          "id": "guitar",
-          "label": "Guitar",
-          "kind": "pitch",
-          "scorePath": "songs/mot-ngay-nao-do/guitar.musicxml",
-          "pdfPath": "songs/mot-ngay-nao-do/guitar.pdf"
-        },
-        {
-          "id": "vocals",
-          "label": "Vocals",
-          "kind": "pitch",
-          "scorePath": "songs/mot-ngay-nao-do/vocals.musicxml",
-          "pdfPath": "songs/mot-ngay-nao-do/vocals.pdf"
-        }
-      ]
-    },
-    {
       "slug": "another-one-bites-the-dust",
       "title": "Another One Bites the Dust",
       "subtitle": "Queen",
@@ -816,6 +603,91 @@
           "kind": "pitch",
           "scorePath": "songs/chung-ta-cua-hien-tai/guitar.musicxml",
           "pdfPath": "songs/chung-ta-cua-hien-tai/guitar.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "co-hen-voi-thanh-xuan",
+      "title": "Có Hẹn Với Thanh Xuân",
+      "subtitle": "Monstar · own drum transcription",
+      "bpm": 100,
+      "meter": "4/4",
+      "difficulty": "unrated",
+      "duration": 219.96,
+      "bars": 89,
+      "hasLyrics": true,
+      "tags": [
+        "drums",
+        "transcription",
+        "vietnamese pop"
+      ],
+      "scorePath": "songs/co-hen-voi-thanh-xuan/score.musicxml",
+      "audioPath": "songs/co-hen-voi-thanh-xuan/audio.m4a",
+      "audioAltPath": "songs/co-hen-voi-thanh-xuan/audio.mp3",
+      "lyricsPath": "songs/co-hen-voi-thanh-xuan/lyrics.lrc",
+      "accent": "#1f6f8b",
+      "sync": {
+        "bpm": 100,
+        "anchorMeasureIndex": 0,
+        "anchorSec": -0.006
+      },
+      "pdfPath": "songs/co-hen-voi-thanh-xuan/score.pdf",
+      "about": {
+        "lead": "An **own drum transcription** of Monstar's *Có Hẹn Với Thanh Xuân*, made by separating the drum stem and detecting hits, then snapping them to a fixed 100 BPM grid. Nobody has checked it note by note by ear.",
+        "sections": [
+          {
+            "title": "Lower-confidence parts",
+            "items": [
+              "**Cymbal voice.** The 8ths are written as *hi-hat*; open hi-hat, ride or shaker all fit the audio in the quieter sections.",
+              "**Tom pitches.** The fill toms were split by measured low-frequency peak, so high/mid/floor order is a best guess.",
+              "**Not detected at all:** ghost notes, hi-hat pedal, and any hand percussion buried in the mix."
+            ]
+          },
+          {
+            "title": "Higher-confidence parts",
+            "text": "Tempo, meter, downbeats, kick pattern, snare backbeat and the section boundaries."
+          },
+          {
+            "title": "Sync",
+            "text": "Bars sit on a fixed **100 BPM** grid with bar 1 starting at **0 s**. Every one of the 603 notated attacks lands within **74 ms** of a detected hit (median 6 ms)."
+          }
+        ],
+        "sources": "Sources: `score.musicxml` (generated from a Demucs drum stem + ADTOF detection), `score.pdf`."
+      },
+      "playlist": "favorite",
+      "parts": [
+        {
+          "id": "drums",
+          "label": "Drums",
+          "kind": "drum",
+          "scorePath": "songs/co-hen-voi-thanh-xuan/score.musicxml",
+          "pdfPath": "songs/co-hen-voi-thanh-xuan/score.pdf",
+          "sync": {
+            "bpm": 100,
+            "anchorMeasureIndex": 0,
+            "anchorSec": -0.006
+          }
+        },
+        {
+          "id": "bass",
+          "label": "Bass",
+          "kind": "pitch",
+          "scorePath": "songs/co-hen-voi-thanh-xuan/bass.musicxml",
+          "pdfPath": "songs/co-hen-voi-thanh-xuan/bass.pdf"
+        },
+        {
+          "id": "piano",
+          "label": "Piano",
+          "kind": "pitch",
+          "scorePath": "songs/co-hen-voi-thanh-xuan/piano.musicxml",
+          "pdfPath": "songs/co-hen-voi-thanh-xuan/piano.pdf"
+        },
+        {
+          "id": "guitar",
+          "label": "Guitar",
+          "kind": "pitch",
+          "scorePath": "songs/co-hen-voi-thanh-xuan/guitar.musicxml",
+          "pdfPath": "songs/co-hen-voi-thanh-xuan/guitar.pdf"
         }
       ]
     },
@@ -1387,6 +1259,146 @@
       ]
     },
     {
+      "slug": "mot-ngay-nao-do",
+      "title": "Một Ngày Nào Đó",
+      "subtitle": "Hoàng Dũng × Đen · own drum transcription",
+      "bpm": 69,
+      "meter": "4/4",
+      "difficulty": "unrated",
+      "duration": 153.04,
+      "bars": 44,
+      "hasLyrics": true,
+      "tags": [
+        "drums",
+        "transcription",
+        "vietnamese pop",
+        "ballad"
+      ],
+      "scorePath": "songs/mot-ngay-nao-do/score.musicxml",
+      "audioPath": "songs/mot-ngay-nao-do/audio.m4a",
+      "audioAltPath": "songs/mot-ngay-nao-do/audio.mp3",
+      "lyricsPath": "songs/mot-ngay-nao-do/lyrics.lrc",
+      "accent": "#8c3b2f",
+      "sync": {
+        "bpm": 69,
+        "anchorMeasureIndex": 0,
+        "anchorSec": 0
+      },
+      "pdfPath": "songs/mot-ngay-nao-do/score.pdf",
+      "playlist": "favorite",
+      "parts": [
+        {
+          "id": "drums",
+          "label": "Drums",
+          "kind": "drum",
+          "scorePath": "songs/mot-ngay-nao-do/score.musicxml",
+          "pdfPath": "songs/mot-ngay-nao-do/score.pdf",
+          "sync": {
+            "bpm": 69,
+            "anchorMeasureIndex": 0,
+            "anchorSec": 0
+          }
+        },
+        {
+          "id": "bass",
+          "label": "Bass",
+          "kind": "pitch",
+          "scorePath": "songs/mot-ngay-nao-do/bass.musicxml",
+          "pdfPath": "songs/mot-ngay-nao-do/bass.pdf"
+        },
+        {
+          "id": "piano",
+          "label": "Piano",
+          "kind": "pitch",
+          "scorePath": "songs/mot-ngay-nao-do/piano.musicxml",
+          "pdfPath": "songs/mot-ngay-nao-do/piano.pdf"
+        },
+        {
+          "id": "guitar",
+          "label": "Guitar",
+          "kind": "pitch",
+          "scorePath": "songs/mot-ngay-nao-do/guitar.musicxml",
+          "pdfPath": "songs/mot-ngay-nao-do/guitar.pdf"
+        },
+        {
+          "id": "vocals",
+          "label": "Vocals",
+          "kind": "pitch",
+          "scorePath": "songs/mot-ngay-nao-do/vocals.musicxml",
+          "pdfPath": "songs/mot-ngay-nao-do/vocals.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "mot-ngay-nao-do-yep",
+      "title": "Một Ngày Nào Đó - YEP",
+      "subtitle": "YEP sheets · Keyboard + Guitar + Drums",
+      "bpm": 69,
+      "meter": "4/4",
+      "difficulty": "unrated",
+      "duration": 288.85,
+      "bars": 82,
+      "hasLyrics": false,
+      "lyricsPath": null,
+      "tags": [
+        "drums",
+        "keyboard",
+        "guitar",
+        "yep",
+        "vietnamese pop",
+        "ballad"
+      ],
+      "scorePath": "songs/mot-ngay-nao-do-yep/score.musicxml",
+      "audioPath": "songs/mot-ngay-nao-do-yep/audio.m4a",
+      "audioAltPath": "songs/mot-ngay-nao-do-yep/audio.mp3",
+      "accent": "#7a5a12",
+      "sync": {
+        "bpm": 69,
+        "anchorMeasureIndex": 0,
+        "anchorSec": 1.09
+      },
+      "pdfPath": "songs/mot-ngay-nao-do-yep/score.pdf",
+      "playlist": "trial",
+      "parts": [
+        {
+          "id": "drums",
+          "label": "Drums",
+          "kind": "drum",
+          "scorePath": "songs/mot-ngay-nao-do-yep/score.musicxml",
+          "pdfPath": "songs/mot-ngay-nao-do-yep/score.pdf",
+          "sync": {
+            "bpm": 69,
+            "anchorMeasureIndex": 0,
+            "anchorSec": 1.09
+          }
+        },
+        {
+          "id": "bass",
+          "label": "Keyboard",
+          "kind": "pitch",
+          "scorePath": "songs/mot-ngay-nao-do-yep/keyboard.musicxml",
+          "pdfPath": "songs/mot-ngay-nao-do-yep/keyboard.pdf",
+          "sync": {
+            "bpm": 69,
+            "anchorMeasureIndex": 0,
+            "anchorSec": 1.09
+          }
+        },
+        {
+          "id": "guitar",
+          "label": "Guitar",
+          "kind": "pitch",
+          "scorePath": "songs/mot-ngay-nao-do-yep/guitar.musicxml",
+          "pdfPath": "songs/mot-ngay-nao-do-yep/guitar.pdf",
+          "sync": {
+            "bpm": 69,
+            "anchorMeasureIndex": 0,
+            "anchorSec": 1.09
+          }
+        }
+      ]
+    },
+    {
       "slug": "smells-like-teen-spirit",
       "title": "Smells Like Teen Spirit",
       "subtitle": "Nirvana",
@@ -1572,6 +1584,63 @@
           "kind": "pitch",
           "scorePath": "songs/thang-tu-la-loi-noi-doi-cua-em/guitar.musicxml",
           "pdfPath": "songs/thang-tu-la-loi-noi-doi-cua-em/guitar.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "trilium-hartekk",
+      "title": "Trilium (Hartekk)",
+      "subtitle": "Own transcription · first pass",
+      "bpm": 134,
+      "meter": "4/4",
+      "difficulty": "unrated",
+      "duration": 65.37,
+      "bars": 36,
+      "hasLyrics": false,
+      "tags": [
+        "drums",
+        "transcription",
+        "hardtekk",
+        "first pass"
+      ],
+      "scorePath": "songs/trilium-hartekk/score.musicxml",
+      "audioPath": "songs/trilium-hartekk/audio.m4a",
+      "audioAltPath": "songs/trilium-hartekk/audio.mp3",
+      "lyricsPath": null,
+      "accent": "#7a2f8f",
+      "sync": {
+        "bpm": 134,
+        "anchorMeasureIndex": 0,
+        "anchorSec": 0
+      },
+      "pdfPath": "songs/trilium-hartekk/score.pdf",
+      "playlist": "favorite",
+      "parts": [
+        {
+          "id": "drums",
+          "label": "Drums",
+          "kind": "drum",
+          "scorePath": "songs/trilium-hartekk/score.musicxml",
+          "pdfPath": "songs/trilium-hartekk/score.pdf",
+          "sync": {
+            "bpm": 134,
+            "anchorMeasureIndex": 0,
+            "anchorSec": 0
+          }
+        },
+        {
+          "id": "bass",
+          "label": "Bass",
+          "kind": "pitch",
+          "scorePath": "songs/trilium-hartekk/bass.musicxml",
+          "pdfPath": "songs/trilium-hartekk/bass.pdf"
+        },
+        {
+          "id": "piano",
+          "label": "Piano",
+          "kind": "pitch",
+          "scorePath": "songs/trilium-hartekk/piano.musicxml",
+          "pdfPath": "songs/trilium-hartekk/piano.pdf"
         }
       ]
     },
